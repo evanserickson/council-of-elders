@@ -33,11 +33,11 @@ Hermes Bot Mode uses profiles, so each Bot keeps its own role and memory. Group 
 
 These prompts are portable: use them as role/system instructions in other agent tools that support custom roles. They are not an executable multi-agent framework by themselves.
 
-## HyperResearch integration
+## HyperResearch included
 
-[HyperResearch](https://github.com/jordan-gibbs/hyperresearch) is an optional, separate deep-research harness. Use it to gather and audit evidence before a council debate; then give the agents the resulting report and source list. See [the integration guide](integrations/hyperresearch.md).
+The repository includes a vendored snapshot of [HyperResearch](https://github.com/jordan-gibbs/hyperresearch) under [`vendor/hyperresearch/`](vendor/hyperresearch/), pinned to upstream commit `8f192b88bf777e2ad6da5e07e4b2ad7af40e2d7c`. Its original README, source, assets, tests, and MIT license are included. See [`vendor/UPSTREAM.md`](vendor/UPSTREAM.md) for provenance and license notes.
 
-This project links to HyperResearch; it does not vendor, modify, or redistribute that repository. Follow its own current README for installation, requirements, licensing, and supported agent platforms. The council prompts do not make HyperResearch a native Hermes Bot.
+Use HyperResearch to gather and audit evidence before a council debate, then give the agents its report and sources. See [the integration guide](integrations/hyperresearch.md). The included upstream project documents Claude Code and OpenAI Codex support; it is not a native Hermes Bot or Hermes integration. Bundling its source does not install or run it automatically.
 
 ## Existing functional roles
 
