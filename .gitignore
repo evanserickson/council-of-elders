@@ -1,5 +1,6 @@
 .DS_Store
 .env
 .venv/
+.venv-hyperresearch/
 __pycache__/
 research/private/

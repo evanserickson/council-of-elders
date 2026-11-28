@@ -23,7 +23,7 @@ The Pope seat is a values lens informed by Catholic social teaching; it does not
 4. Ask the neutral [moderator prompt](council/moderator.md) to synthesize the disagreement, state uncertainties, and recommend a next step.
 5. If material facts are missing, research them before treating the recommendation as settled.
 
-A copy-and-paste starter prompt is in [the prompt kit](council/prompt-kit.md).
+A copy-and-paste starter prompt is in [the prompt kit](council/prompt-kit.md). For a quick live walkthrough, follow the [Hermes demo guide](DEMO.md).
 
 ## Hermes Agent setup
 
@@ -53,4 +53,4 @@ The original [entrepreneurship](elders/entrepreneurship.md), [marketing](elders/
 
 ## License
 
-The original role prompts and project materials in this repository are released under the MIT License. HyperResearch is a separate project under its own license; see its repository for terms.
+The council prompts and project materials are released under the root MIT License. The vendored HyperResearch snapshot is also MIT-licensed; its original license and attribution are preserved in [`vendor/hyperresearch/LICENSE`](vendor/hyperresearch/LICENSE) and [`vendor/UPSTREAM.md`](vendor/UPSTREAM.md).
