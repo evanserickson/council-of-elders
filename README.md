@@ -1,0 +1,56 @@
+# Council of Elders
+
+A deliberately adversarial four-seat advisory council for business and life decisions. Each seat uses a distinct lens inspired by public ideas associated with Alex Hormozi, Brian Tracy, Donald Trump, and the Pope. These are fictional analytical roles—not the people themselves, not endorsements, and not sources of private knowledge or verbatim quotes.
+
+The council is designed to disagree productively: each adviser states a position, challenges the strongest rival argument, and identifies what evidence could change their mind. The goal is a better decision, not a fake consensus.
+
+## The four seats
+
+| Seat | Primary lens | Default challenge |
+|---|---|---|
+| [Hormozi-inspired Operator](agents/alex-hormozi.md) | Offer, value, revenue, unit economics, speed to proof | “Who will pay, and what evidence says this offer works?” |
+| [Tracy-inspired Execution Coach](agents/brian-tracy.md) | Goals, priorities, time, follow-through, measurable execution | “What is the single highest-value next action?” |
+| [Trump-inspired Negotiator](agents/donald-trump.md) | Positioning, leverage, attention, negotiation, decisive advantage | “What is our leverage, and how do we improve the deal?” |
+| [Papal / Catholic Social Teaching Lens](agents/the-pope.md) | Human dignity, common good, solidarity, stewardship, responsibility | “Who bears the cost, and is the outcome worthy of people?” |
+
+The Pope seat is a values lens informed by Catholic social teaching; it does not claim to represent the current Pope, the Holy See, or an official Church position.
+
+## Use the council
+
+1. Give all four agents the same decision question and relevant facts.
+2. Have each write an independent opening recommendation before seeing the others' answers.
+3. Run a rebuttal round using [the council protocol](council/protocol.md). Require each agent to challenge an argument, not a person.
+4. Ask the neutral [moderator prompt](council/moderator.md) to synthesize the disagreement, state uncertainties, and recommend a next step.
+5. If material facts are missing, research them before treating the recommendation as settled.
+
+A copy-and-paste starter prompt is in [the prompt kit](council/prompt-kit.md).
+
+## Hermes Agent setup
+
+In the Hermes desktop app, open **Bots**, create one Bot per seat, and paste the matching file from `agents/` into that Bot's role/SOUL field. Create one additional Bot with `council/moderator.md` if you want a dedicated synthesis role. Start a group chat with the four advisers and the moderator; ask the moderator to run the rounds in `council/protocol.md`.
+
+Hermes Bot Mode uses profiles, so each Bot keeps its own role and memory. Group behavior and exact UI labels can vary by Hermes version; see the current [Bot Mode guide](https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode).
+
+These prompts are portable: use them as role/system instructions in other agent tools that support custom roles. They are not an executable multi-agent framework by themselves.
+
+## HyperResearch integration
+
+[HyperResearch](https://github.com/jordan-gibbs/hyperresearch) is an optional, separate deep-research harness. Use it to gather and audit evidence before a council debate; then give the agents the resulting report and source list. See [the integration guide](integrations/hyperresearch.md).
+
+This project links to HyperResearch; it does not vendor, modify, or redistribute that repository. Follow its own current README for installation, requirements, licensing, and supported agent platforms. The council prompts do not make HyperResearch a native Hermes Bot.
+
+## Existing functional roles
+
+The original [entrepreneurship](elders/entrepreneurship.md), [marketing](elders/marketing.md), and [software development](elders/software-dev.md) drafts are retained as optional, domain-focused prompts. They are not members of the four-seat adversarial council.
+
+## Safety and limitations
+
+- The names describe inspirations for fictional roles; the agents must not claim to be these real people or imply their approval.
+- No role has special access to private thoughts, current statements, or personal advice from the named figures.
+- Treat business, legal, financial, medical, and religious claims as needing independent verification appropriate to their stakes.
+- Require sources for factual claims. Mark assumptions and uncertainty plainly. Never invent citations, quotes, testimonials, statistics, or guarantees.
+- Use the debate to surface trade-offs—not as a substitute for accountable human judgment.
+
+## License
+
+The original role prompts and project materials in this repository are released under the MIT License. HyperResearch is a separate project under its own license; see its repository for terms.
