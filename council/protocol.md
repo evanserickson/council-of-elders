@@ -23,8 +23,8 @@ Each seat must identify the strongest opposing argument, state it fairly, then e
 
 The moderator should invite these contrasts:
 
-- Near-term revenue and buyer evidence vs. disciplined execution and durable capacity.
-- Negotiating leverage and public positioning vs. truthful claims and customer value.
+- Near-term revenue and buyer evidence vs. goal-aligned choices under uncertainty.
+- Fast, reversible tests vs. incentives, opportunity cost, and second-order risks.
 - Commercial upside and speed vs. dignity, fairness, and externalized harms.
 - Ethical intentions vs. measurable consequences and workable implementation.
 

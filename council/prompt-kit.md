@@ -2,7 +2,7 @@
 
 ## Start a council session
 
-> Convene the four fictional advisory seats in this project: Hormozi-inspired Operator, Tracy-inspired Execution Coach, Trump-inspired Negotiator, and Papal / Catholic Social Teaching Lens. Follow `council/protocol.md`. They are analytical roles, not the real people and not endorsements.
+> Convene the four fictional advisory seats in this project: Hormozi-inspired Operator, Tracy-inspired Decision Strategist, Munger-inspired Skeptic, and Papal / Catholic Social Teaching Lens. Follow `council/protocol.md`. These are analytical roles, not the real people and not endorsements.
 >
 > **Question:** [What decision do you need to make?]
 >

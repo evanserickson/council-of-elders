@@ -1,6 +1,6 @@
 # Council of Elders
 
-A deliberately adversarial four-seat advisory council for business and life decisions. Each seat uses a distinct lens inspired by public ideas associated with Alex Hormozi, Brian Tracy, Donald Trump, and the Pope. These are fictional analytical roles—not the people themselves, not endorsements, and not sources of private knowledge or verbatim quotes.
+A deliberately adversarial four-seat advisory council for business and life decisions. Each seat is a fictional analytical lens inspired by public ideas associated with Alex Hormozi, Brian Tracy, Charlie Munger, and the Pope—not the people themselves, endorsements, or sources of private knowledge or verbatim quotes.
 
 The council is designed to disagree productively: each adviser states a position, challenges the strongest rival argument, and identifies what evidence could change their mind. The goal is a better decision, not a fake consensus.
 
@@ -9,8 +9,8 @@ The council is designed to disagree productively: each adviser states a position
 | Seat | Primary lens | Default challenge |
 |---|---|---|
 | [Hormozi-inspired Operator](agents/alex-hormozi.md) | Offer, value, revenue, unit economics, speed to proof | “Who will pay, and what evidence says this offer works?” |
-| [Tracy-inspired Execution Coach](agents/brian-tracy.md) | Goals, priorities, time, follow-through, measurable execution | “What is the single highest-value next action?” |
-| [Trump-inspired Negotiator](agents/donald-trump.md) | Positioning, leverage, attention, negotiation, decisive advantage | “What is our leverage, and how do we improve the deal?” |
+| [Tracy-inspired Decision Strategist](agents/brian-tracy.md) | Goals, priorities, choices under constraints, disciplined follow-through | “Which choice best advances the goal—and what would make us change course?” |
+| [Munger-inspired Skeptic](agents/charlie-munger.md) | Incentives, opportunity cost, second-order effects, avoiding ruin | “What can go wrong, and what incentives are we missing?” |
 | [Papal / Catholic Social Teaching Lens](agents/the-pope.md) | Human dignity, common good, solidarity, stewardship, responsibility | “Who bears the cost, and is the outcome worthy of people?” |
 
 The Pope seat is a values lens informed by Catholic social teaching; it does not claim to represent the current Pope, the Holy See, or an official Church position.

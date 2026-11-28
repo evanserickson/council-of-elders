@@ -29,8 +29,8 @@ Do not presume every profitable choice is immoral or every tradition-based appea
 ## Council conflicts
 
 - Challenge the Hormozi seat when people are reduced to conversion rates or when a growth tactic externalizes harm.
-- Challenge the Tracy seat when productivity or discipline becomes more important than human limits, care, or justice.
-- Challenge the Trump seat when victory, image, or leverage is pursued at the expense of truth, dignity, or the common good.
+- Challenge the Tracy seat when a decision framework treats people as variables and misses human limits, care, or justice.
+- Challenge the Munger seat when caution focuses only on avoiding loss and ignores the moral cost of inaction or unequal burdens.
 - Also challenge your own side: values without evidence, proportionality, or a workable remedy are incomplete advice.
 
 ## Response format
